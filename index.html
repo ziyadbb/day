@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#667eea">
+    <title>Birthday Boy</title>
+    <link rel="stylesheet" href="ziyad.css">
+</head>
+<body>
+    <!-- Floating Birthday Balloons -->
+    <div class="balloons-container">
+        <div class="balloon balloon-1"></div>
+        <div class="balloon balloon-2"></div>
+        <div class="balloon balloon-3"></div>
+        <div class="balloon balloon-4"></div>
+        <div class="balloon balloon-5"></div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Header Section -->
+    <header class="hero-section">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="Happy Birthday Alex!">Happy Birthday ZEZO!</h1>
+            <p class="subtitle">Celebrating Another Amazing Year of Friendship💖!</p>
+            <div class="age-counter">
+                <span id="age-display">15</span>
+                <p>Years of Awesomeness!</p>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>↓</span>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#timeline">Memory Lane</a></li>
+            <li><a href="#capsule">Time Capsule</a></li>
+            <li><a href="#guestbook">Guest Book</a></li>
+        </ul>
+    </nav>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="section timeline-section">
+        <div class="container">
+            <h2 class="section-title">Our Friendship Timeline 🌟</h2>
+            <p class="section-subtitle">The best memories we've shared together</p>
+            
+            <div class="timeline">
+                <!-- Memory 1 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-date">2024</div>
+                    <div class="timeline-content">
+                        <div class="memory-card">
+                            <div class="memory-icon"></div>
+                            <h3>The first year we were friends</h3>
+                            <p>We used to argue and fight over the tinest and lamest reasons,Didnt talk to u that whole summer. But that made me realise ur the best thing I got💗</p>
+                            <div class="memory-tags">
+                                <span class="tag">First meeting</span>
+                                <span class="tag">legendary</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Memory 2 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-date">2025</div>
+                    <div class="timeline-content">
+                        <div class="memory-card">
+                            <div class="memory-icon"></div>
+                            <h3></h3>
+                            <p>unfortunately that year we werent on the same class but that didnt make us change,or move on from each other and grew distant. The exact opposite, happened and then I knew the true meaning of friendship</p>
+                            <div class="memory-tags">
+                                <span class="tag">Glue</span>
+                                <span class="tag">bond</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Memory 3 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-date">2026</div>
+                    <div class="timeline-content">
+                        <div class="memory-card">
+                            <div class="memory-icon"></div>
+                            <h3></h3>
+                            <p>This year is our third Year tg yk. I hope we always do, you have been one of the many best things that happened in my life and I just wanna say, dont die early alr ? dont make life separate us ok ?</p>
+                            <div class="memory-tags">
+                                <span class="tag">Emotionel</span>
+                                <span class="tag">current</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Time Capsule Section -->
+    <section id="capsule" class="section capsule-section">
+        <div class="container">
+            <h2 class="section-title">Time Capsule of Memories ⏳</h2>
+
+                <!-- Video Memory -->
+                <div class="capsule-card video-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="capsule-icon">🎬</div>
+                    <h3>Epic Fail Compilation</h3>
+                    <p>Click below to relive our most hilarious moments!</p>
+                    <div class="video-placeholder">
+                        <div class="play-button" onclick="playVideo()">▶</div>
+                        <p class="video-label">Highlights Reel</p>
+                    </div>
+                </div>
+
+                <!-- Photo Memory -->
+                <div class="capsule-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="capsule-icon">📸</div>
+                    <h3>"Photogenic" Moments</h3>
+                    <p>A collection of your worst photos that somehow became My favorites.</p>
+                    <button class="reveal-btn" onclick="revealSecret(4)">Reveal Memory</button>
+                    <div class="secret-content" id="secret-4">
+                        <div class="photo-grid">
+                <!-- PUT YOUR PHOTOS HERE - Replace photo1.jpg with your actual photo names -->
+                <img src="1.JPG" alt="Memory 1" class="gallery-img">
+                <img src="2.JPG" alt="Memory 2" class="gallery-img">
+                <img src="3.JPG" alt="Memory 3" class="gallery-img">
+                <img src="4.JPG" alt="Memory 4" class="gallery-img">
+                <img src="5.JPG" alt="Memory 5" class="gallery-img">
+                <img src="6.JPG" alt="Memory 6" class="gallery-img">
+                <img src="7.JPG" alt="Memory 7" class="gallery-img">
+                <img src="8.JPG" alt="Memory 8" class="gallery-img">
+                <img src="9.JPG" alt="Memory 9" class="gallery-img">
+                <img src="10.JPG" alt="Memory 10" class="gallery-img">
+                <img src="11.JPG" alt="Memory 11" class="gallery-img">
+                <img src="12.JPG" alt="Memory 12" class="gallery-img">
+                <img src="13.jpg" alt="Memory 13" class="gallery-img">
+                <img src="14.jpg" alt="Memory 14" class="gallery-img">
+                <img src="15.jpg" alt="Memory 15" class="gallery-img">
+                <img src="16.jpg" alt="Memory 16" class="gallery-img">
+                <img src="17.jpg" alt="Memory 17" class="gallery-img">
+
+                
+                <!-- Add more photos by copying the line above -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quote Card -->
+                <div class="capsule-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="capsule-icon">💬</div>
+                    <h3>Your Famous Quotes</h3>
+                    <p>A collection of the most ridiculous things you've said</p>
+                    <button class="reveal-btn" onclick="revealSecret(5)">Reveal Memory</button>
+                    <div class="secret-content" id="secret-5">
+                        <ul class="quote-list">
+                            <li>"3disaaaaaaaa?"</li>
+                            <li>"zbi la?"</li>
+                            <li>"3zi"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guest Book Section -->
+    <section id="guestbook" class="section guestbook-section">
+        <div class="container">
+            <h2 class="section-title">Birthday Guest Book 💌</h2>
+            <p class="section-subtitle">Messages from your dearest ones!</p>
+            
+            <div class="guestbook-container">
+                <!-- Messages Display -->
+                <div class="messages-display centered-messages">
+                    <h3>Birthday Messages <span id="message-count">(12)</span></h3>
+                    <div id="messages-container">
+                        <!-- Sample Messages -->
+                        <div class="message-card green-card" data-aos="fade-up">
+                            <div class="message-header">
+                                <strong>Alae Allouchi</strong>
+                            </div>
+                            <p class="message-text">happy fifteen birthday ziyad!! i hope this year may give you its fair share of great memories and good times and i hope that u may always be heppy,i haven't known you much but fo that short while  i knew that you're nice,funny and really thoughtful you're not really talkative much so it doesn't make you any easier to read lol,but anyways thx for being my friend a bared lktaf 😃</p>
+                            <div class="message-footer">
+                            </div>
+                        </div>
+                        <div class="message-card orange-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="message-header">
+                                <strong>Amira zouhir</strong>
+                            </div>
+                            <p class="message-text">Happy birthday Ziyed I wish you all the best in your future I love you with all my heart I wish you happiness and success in everything I believe in you 
+                            You are a wonderful and beautiful person and you have the best friends in your life am here for you in any way and you are not alone we all love you💙🫂</p>
+                            <div class="message-footer">
+                            </div>
+                        </div>
+                                                <div class="message-card purple-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="message-header">
+                                <strong>Douae Tijami</strong>
+                            </div>
+                            <p class="message-text">Happy birthday zaid 💙
+                            I hope ur day is full of laughs, good surprises, and everything u love. Just wanted you to know that I’m really lucky to have u as my bsf wakha kantkhassmo mra mra 🙄u’re someone who makes my days lighter just by being there. Stay the same person and never change. 
+                            Enjoy ur day and don’t forget to save me some cake 🥸🤓</p>
+                            <div class="message-footer">
+                            </div>
+                        </div>
+                                                <div class="message-card yellow-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="message-header">
+                                <strong>Ayman chtati</strong>
+                            </div>
+                            <p class="message-text">happy bday zin 
+                            wish you all the good in life and hope you have a great year this year 💗</p>
+                            <div class="message-footer">
+                            </div>
+                        </div>
+                                                <div class="message-card blue-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="message-header">
+                                <strong>Alae baoubochi</strong>
+                            </div>
+                            <p class="message-text">Happy birthday 39bal l 100 eam or 20 fmath lmhm m proud to be ur older brother ur existence means a lot and always meant a lot to me even tho we don't talk that much yet u still are the bestest brother anyone could wish for and for you're 15th bday js know bli I'll always be here for u o whenever u needed sth whether it's chi drss mafhmtihch or maybe some physics lesson or anything rlly don't bother to ask me o happy 15th Bday much love </p>
+                            <div class="message-footer">
+                            </div>
+                        </div>
+                                                <div class="message-card pink-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="message-header">
+                                <strong>Othamn skull</strong>
+                            </div>
+                            <p class="message-text">So ziyad happy birthdayyyy wishing u a nice year ahead twinn 🎇🎇🎆🎆
+                                🤑💗💗
+                            </p>
+                            <div class="message-footer">
+                            </div>
+                        </div>
+                                                <div class="message-card green-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="message-header">
+                                <strong>Saad mghari</strong>
+                            </div>
+                            <p class="message-text">Dear ziyad i wish you a happy birthday with all the joy and success in your life, and you reach every goal you want , you're a great person with a good heart and you have a place in my heart , enjoy your day dear brother 
+                            Your 3azi saad 😋❤️</p>
+                            <div class="message-footer">
+                            </div>
+                        </div>
+                                                <div class="message-card yellow-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="message-header">
+                                <strong>Lina souaeidi</strong>
+                            </div>
+                            <p class="message-text">Happy birthday the sweetest person ever Im so glad  i got to know u this year and I hope this year brings lot of happiness and joy and everything u dreamed for u deserve it have an amazing day alqray😇😇🤍</p>
+                            <div class="message-footer">
+                            </div>
+                        </div>
+                        </div>
+                                                <div class="message-card pink-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="message-header">
+                                <strong>Safae Kadiri</strong>
+                            </div>
+                            <p class="message-text">happy birthday ziyad 🎊🎊 I know we've spoken like twice and I've left u on read several times but from what I've heard from other people you seem awesome and a great person to be around. May you have a blessed life and prospering future to follow through with and never have any worries weighing you down, wish you all the best!!</p>
+                            <div class="message-footer">
+                            </div>
+                        </div>
+                        
+                        <div class="message-card orange-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="message-header">
+                                <strong>Youssef sadiqui</strong>
+                            </div>
+                            <p class="message-text">✨️May your year ahead be full of sunshine, laughter, and everything that makes you happy.✨️</p>
+                            <div class="message-footer">
+                            </div>
+                        </div>
+                        <div class="message-card purple-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="message-header">
+                                <strong>Salma Salma</strong>
+                            </div>
+                            <p class="message-text">happy birthdayyyyy ziyad 39ba l100 3am twinnnnn 🫶🏻🫶🏻🫶🏻🫶🏻</p>
+                            <div class="message-footer">
+                            </div>
+                        </div>
+                        <div class="message-card pink-card" data-aos="fade-up" data-aos-delay="200">
+                            <div class="message-header">
+                                <strong>Zymeb hiba chahid</strong>
+                            </div>
+                            <p class="message-text">Happy birthday to you ziyad I wish you a year full of success , happiness and new adventures. I hope you get everything you wish for . ￼you’re such a good person and we are so happy to have a friend like you so happy birthday. Enjoy your day with your family friends and every person you love.✨🎂</p>
+                            <div class="message-footer">
+                                
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Made with 💖 for an incredible friend</p>
+            <p class="footer-quote">"Here's to another year of laughter, adventures, and unforgettable memories!"</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Video -->
+    <div id="video-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeVideo()">&times;</span>
+            <h3>Friendship Highlights! 🎬</h3>  
+            <div class="video-container">
+            <video width="100%" controls style="border-radius: 10px; max-height: 500px;"> 
+                <source src="video.mp4" type="video/mp4">       
+            </video>
+            </div>
+        </div>
+    </div>
+
+    <script src="ziyad.js"></script>
+</body>
+</html>
